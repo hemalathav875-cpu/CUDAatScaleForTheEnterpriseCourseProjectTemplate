@@ -29,7 +29,6 @@ The project converts 100 RGB images into grayscale images using a CUDA kernel.
 See `cuda_image_comparison.png` for the original and grayscale image comparison.
 
 ## How to Compile
-nvcc -O2 src/batch_grayscale.cu -o bin/batch_grayscale
-
+nvcc -O2 batch_grayscale.cu -o bin/batch_grayscale
 ## How to Run
 ./bin/batch_grayscale
